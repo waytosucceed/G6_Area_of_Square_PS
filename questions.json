@@ -1,0 +1,315 @@
+{
+  "heading": "G6_Area of Square",
+  "topics": [
+    {
+      "heading": "Area of Square",
+      "questions": [
+  
+  {
+    "questionNo": 1,
+    "question": [
+      "Find the area of the square shown."
+    ],
+    "options": [
+      { "text": "1 cm²" },
+      { "text": "1 m²" },
+      { "text": "2 m²" },
+      { "text": "10 m²" }
+    ],
+    "answer": 1,
+    "image": "./assests/images/question/10.png"
+  },
+  {
+    "questionNo": 2,
+    "question": [
+      "Find the area of the square shown."
+    ],
+    "options": [
+      { "text": "22 cm²" },
+      { "text": "22 m²" },
+      { "text": "121 cm²" },
+      { "text": "121 m²" }
+    ],
+    "answer": 2,
+    "image": "./assests/images/question/11.png"
+  },
+  {
+    "questionNo": 3,
+    "question": [
+      "Find the missing side."
+    ],
+    "options": [
+      { "text": "10 cm" },
+      { "text": "11 cm" },
+      { "text": "12 cm" },
+      { "text": "13 cm" }
+    ],
+    "answer": 2,
+    "image": "./assests/images/question/12.png"
+  },
+  {
+    "questionNo": 4,
+    "question": [
+      "Find the area in m²."
+    ],
+    "options": [
+      { "text": "250000 m²" },
+      { "text": "25000 m²" },
+      { "text": "2500 m²" },
+      { "text": "250 m²" }
+    ],
+    "answer": 0,
+    "image": "./assests/images/question/13.png"
+  },
+  {
+    "questionNo": 5,
+    "question": [
+      "A square tile has each side of 40 cm. Find the area it covers."
+    ],
+    "options": [
+      { "text": "1600 cm²" },
+      { "text": "1400 cm²" },
+      { "text": "1500 cm²" },
+      { "text": "1800 cm²" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 6,
+    "question": [
+      "The area of a square is 49 cm².",
+      "<br>What is the length of each side?"
+    ],
+    "options": [
+      { "text": "7 cm" },
+      { "text": "6 cm" },
+      { "text": "5 cm" },
+      { "text": "4 cm" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 7,
+    "question": [
+      "The area of a square is 36 m².",
+      "<br>Find its side length."
+    ],
+    "options": [
+      { "text": "4 m" },
+      { "text": "5 m" },
+      { "text": "7 m" },
+      { "text": "6 m" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 8,
+    "question": [
+      "Each side of a square park is 15 m long. Find its area."
+    ],
+    "options": [
+      { "text": "200 m²" },
+      { "text": "215 m²" },
+      { "text": "225 m²" },
+      { "text": "240 m²" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 9,
+    "question": [
+      "The side of one square is 8 cm. If another square's side is twice as long, find the ratio of their areas."
+    ],
+    "options": [
+      { "text": "1 : 2" },
+      { "text": "1 : 3" },
+      { "text": "1 : 4" },
+      { "text": "1 : 8" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 10,
+    "question": [
+      "A square has a side of 10 cm. If another square has its side reduced to half, what is its area?"
+    ],
+    "options": [
+      { "text": "25 cm²" },
+      { "text": "50 cm²" },
+      { "text": "75 cm²" },
+      { "text": "100 cm²" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 11,
+    "question": [
+      "Find the area of the square shown below."
+    ],
+    "options": [
+      { "text": "9 m²" },
+      {
+        "textParts": [
+          { "fraction": { "whole": "10", "numerator": "1", "denominator": "4" } },
+          " m²"
+        ]
+      },
+      {
+        "textParts": [
+          { "fraction": { "whole": "10", "numerator": "1", "denominator": "2" } },
+          " m²"
+        ]
+      },
+      {
+        "textParts": [
+          { "fraction": { "whole": "10", "numerator": "9", "denominator": "16" } },
+          " m²"
+        ]
+      }
+    ],
+    "answer": 3,
+    "image": "./assests/images/question/14.png"
+  },
+  {
+    "questionNo": 12,
+    "question": [
+      "Find the area of the square shown below."
+    ],
+    "options": [
+      {
+        "textParts": [
+          { "fraction": { "whole": "2", "numerator": "1", "denominator": "4" } },
+          " cm²"
+        ]
+      },
+      {
+        "textParts": [
+          { "fraction": { "whole": "3", "numerator": "1", "denominator": "16" } },
+          " cm²"
+        ]
+      },
+      { "text": "3 cm²" },
+      {
+        "textParts": [
+          { "fraction": { "whole": "3", "numerator": "1", "denominator": "2" } },
+          " cm²"
+        ]
+      }
+    ],
+    "answer": 1,
+    "image": "./assests/images/question/15.png"
+  },
+  {
+    "questionNo": 13,
+    "question": [
+      "Find the area of the square shown below."
+    ],
+    "options": [
+      { "text": "16 m²" },
+      { "text": "18 m²" },
+      {
+        "textParts": [
+          { "fraction": { "whole": "19", "numerator": "1", "denominator": "2" } },
+          " m²"
+        ]
+      },
+      {
+        "textParts": [
+          { "fraction": { "whole": "20", "numerator": "1", "denominator": "4" } },
+          " m²"
+        ]
+      }
+    ],
+    "answer": 3,
+    "image": "./assests/images/question/16.png"
+  },
+  {
+    "questionNo": 14,
+    "question": [
+      "Find the area of the square shown below."
+    ],
+    "options": [
+      {
+        "textParts": [
+          { "fraction": { "whole": "6", "numerator": "1", "denominator": "4" } },
+          " m²"
+        ]
+      },
+      {
+        "textParts": [
+          { "fraction": { "whole": "7", "numerator": "1", "denominator": "4" } },
+          " m²"
+        ]
+      },
+      {
+        "textParts": [
+          { "fraction": { "whole": "7", "numerator": "9", "denominator": "16" } },
+          " m²"
+        ]
+      },
+      { "text": "8 m²" }
+    ],
+    "answer": 2,
+    "image": "./assests/images/question/17.png"
+  },
+  {
+    "questionNo": 15,
+    "question": [
+      "Find the area of the given shape.<br><img  src = './assests/images/question/18.png'  width = '30%' >",
+      "<br>Area = ______ square units"
+    ],
+    "input": [""],
+    "answer": ["49"]
+  },
+  {
+    "questionNo": 16,
+    "question": [
+      "Find the area of the given shape.<br><img  src = './assests/images/question/19.png'  width = '30%' >",
+      "<br>Area = ______ square units"
+    ],
+    "input": [""],
+    "answer": ["81"]
+  },
+  {
+    "questionNo": 17,
+    "question": [
+      "This square has one-centimeter squares drawn on it. Find the area.<br><img  src = './assests/images/question/20.png'  width = '30%' >",
+      "<br>Area = ______ cm²"
+    ],
+    "input": [""],
+    "answer": ["36"]
+  },
+  {
+    "questionNo": 18,
+    "question": [
+      "This square has squares drawn on part of it. Its area is:<br><img  src = './assests/images/question/21.png'  width = '30%' >",
+      "<br>Area = ______ square units"
+    ],
+    "input": [""],
+    "answer": ["16"]
+  },
+  {
+    "questionNo": 19,
+    "question": [
+      "This square has squares drawn on part of it. Its area is:<br><img  src = './assests/images/question/22.png'  width = '30%' >",
+      "<br>Area = ______ square units"
+    ],
+    "input": [""],
+    "answer": ["49"]
+  },
+  {
+    "questionNo": 20,
+    "question": [
+      "This square has marks every centimetre along one edge. Work out its area.<br><img  src = './assests/images/question/23.png'  width = '30%' >",
+      "<br>Area = ______ square units"
+    ],
+    "input": [""],
+    "answer": ["64"]
+  }
+
+
+
+      ]
+    }
+  ]
+}
